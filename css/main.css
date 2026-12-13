@@ -1,6 +1,20 @@
-body {
-    margin: 60px auto;
-    width: 70%;
+body { margin: 0; }
+main { width: 70%; margin: 42px auto; overflow-wrap: anywhere; }
+.dhec-home {
+    display: flex; align-items: center; gap: 6px; box-sizing: border-box;
+    min-height: 36px; padding: 7px 15%;
+    background: #852c32; color: #fff; text-decoration: none;
+    font: 600 14px/1.4 system-ui, sans-serif;
+}
+.dhec-home:hover, .dhec-home:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.dhec-home:focus-visible { outline: 2px solid white; outline-offset: -4px; }
+@media (max-width: 600px) { .dhec-home { font-size: 13px; } }
+.researcher { color: #852c32; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 720px) {
+    .dhec-home { padding-inline: 16px; }
+    main { width: auto; margin: 24px 16px; }
+    main h1 { font-size: 1.55rem; }
+    main ul { padding-left: 20px; }
 }
 nav ul, footer ul {
     font-family:'Helvetica', 'Arial', 'Sans-Serif';
